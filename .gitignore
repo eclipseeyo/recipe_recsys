@@ -1,0 +1,26 @@
+# Виртуальное окружение
+.venv/
+.venv311/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# Логи
+*.log
+
+# Переменные окружения
+.env
+
+# Модели (если большие)
+models/*.pkl
+models/*.joblib
+
+data/

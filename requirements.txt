@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+pydantic
+pydantic-settings
+scikit-learn
+joblib
+scipy
+numpy==1.26.4
+scikit-surprise
+pandas
+openai
+vk-api
+requests
